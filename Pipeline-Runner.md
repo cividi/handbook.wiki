@@ -33,4 +33,4 @@ Articles:
 * limited support for types of databases, storage (has PostGRES, S3 bucket)
 
 Proposal for schema/concept of pipelines and how to use pipeline runner for it:
-[concept_proposal](https://photos.app.goo.gl/Lh3LbKsVt7QjVHcR9)
+[concept_proposal](https://photos.app.goo.gl/fSZf6LUtJuzZz5qz5)
