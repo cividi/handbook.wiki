@@ -26,4 +26,4 @@ airflow@573ef8908e96:~$ airflow initdb
 * limited support for types of databases, storage (has PostGRES, S3 bucket)
 
 Proposal for schema/concept of pipelines and how to use pipeline runner for it:
-[concet_proposal](https://photos.app.goo.gl/Lh3LbKsVt7QjVHcR9)
+[concept_proposal](https://photos.app.goo.gl/Lh3LbKsVt7QjVHcR9)
