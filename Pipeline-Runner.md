@@ -16,10 +16,17 @@ Use volumes:
 Init db:  
 docker exec -ti <coked id> bash  
 airflow@573ef8908e96:~$ airflow initdb  
-
+Test task:  
+airflow test Helloworld task_5 2016-04-15  
 
 * Operators, Sensors and Hooks can be custom made, airflow documention you can find pre-defined ones. They are all derived from Base{Operator, Sensor, Hook}. 
 * option for parametrized notebooks
+
+Articles:
+* [https://michal.karzynski.pl/blog/2017/03/19/developing-workflows-with-apache-airflow/#:~:text=When%20you%20reload%20the%20Airflow,DAG%20listed%20in%20Airflow%20UI.&text=In%20order%20to%20start%20a,the%20progress%20of%20the%20run.](https://michal.karzynski.pl/blog/2017/03/19/developing-workflows-with-apache-airflow/#:~:text=When%20you%20reload%20the%20Airflow,DAG%20listed%20in%20Airflow%20UI.&text=In%20order%20to%20start%20a,the%20progress%20of%20the%20run.)
+* [https://blog.insightdatascience.com/airflow-101-start-automating-your-batch-workflows-with-ease-8e7d35387f94](https://blog.insightdatascience.com/airflow-101-start-automating-your-batch-workflows-with-ease-8e7d35387f94)
+
+
 
 ### Orchest
 * grid search
