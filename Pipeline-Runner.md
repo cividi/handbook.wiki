@@ -1,14 +1,24 @@
 ## Epic: As a data engineer I want to run repeatable analysis pipelines on a suitable runner.
 
-Docker image: [https://github.com/puckel/docker-airflow](https://github.com/puckel/docker-airflow)
-Airflow official Docker images: [https://github.com/apache/airflow/blob/master/IMAGES.rst#airflow-docker-images](https://github.com/apache/airflow/blob/master/IMAGES.rst#airflow-docker-images)  
+Proposal for schema/concept of pipelines and how to use pipeline runner for it:
+[concept_proposal](https://photos.app.goo.gl/fSZf6LUtJuzZz5qz5)
+
+
 Suggestions for pipeline runner:  
-* Airflow
+* Airflow 
 * orchest
+* Prefect
 
 ### Airflow
 First article to read: [https://towardsdatascience.com/getting-started-with-airflow-using-docker-cd8b44dbff98](https://towardsdatascience.com/getting-started-with-airflow-using-docker-cd8b44dbff98)  
 
+* to see in details why indeed Airflow might not be good solution and it leads me to research Prefect, read this article:
+[https://towardsdatascience.com/is-apache-airflow-good-enough-for-current-data-engineering-needs-c7019b96277d](https://towardsdatascience.com/is-apache-airflow-good-enough-for-current-data-engineering-needs-c7019b96277d)
+* not suitable for data pipelines (sharing data between steps/tasks)
+
+For experiment part:
+Docker image: [https://github.com/puckel/docker-airflow](https://github.com/puckel/docker-airflow)
+Airflow official Docker images: [https://github.com/apache/airflow/blob/master/IMAGES.rst#airflow-docker-images](https://github.com/apache/airflow/blob/master/IMAGES.rst#airflow-docker-images)  
 How to run docker image with local storage/mounted volume:
 
 ```sh
@@ -39,8 +49,17 @@ Articles:
 
 
 ### Orchest
+Docs you can find here: [https://orchest.readthedocs.io/en/latest/index.html](https://orchest.readthedocs.io/en/latest/index.html). 
+* jupyter notebook only
 * grid search
 * limited support for types of databases, storage (has PostGRES, S3 bucket)
+* suitable for data pipelines
 
-Proposal for schema/concept of pipelines and how to use pipeline runner for it:
-[concept_proposal](https://photos.app.goo.gl/fSZf6LUtJuzZz5qz5)
+### Prefect
+
+Article: [https://medium.com/the-prefect-blog/why-not-airflow-4cfa423299c4](https://medium.com/the-prefect-blog/why-not-airflow-4cfa423299c4)
+
+* good documentation ([https://docs.prefect.io/](https://docs.prefect.io/))
+* derived from the experience with Airflow
+* intuitive how to use it (or at least more than Airflow)
+* python based as well
