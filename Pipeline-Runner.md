@@ -63,3 +63,23 @@ Article: [https://medium.com/the-prefect-blog/why-not-airflow-4cfa423299c4](http
 * derived from the experience with Airflow
 * intuitive how to use it (or at least more than Airflow)
 * python based as well
+
+
+Hello world looks like this:
+```
+from prefect import task, Flow, Parameter
+
+
+@task(log_stdout=True)
+def say_hello(name):
+    print("Hello, {}!".format(name))
+
+
+with Flow("My First Flow") as flow:
+    name = Parameter('name')
+    say_hello(name)
+
+
+flow.run(name='world') # "Hello, world!"
+flow.run(name='Marvin') # "Hello, Marvin!"
+```
