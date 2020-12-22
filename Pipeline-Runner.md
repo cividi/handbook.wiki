@@ -63,6 +63,7 @@ Article: [https://medium.com/the-prefect-blog/why-not-airflow-4cfa423299c4](http
 * derived from the experience with Airflow
 * intuitive how to use it (or at least more than Airflow)
 * python based as well
+* possible dynamic parametrization
 
 
 Hello world looks like this:
