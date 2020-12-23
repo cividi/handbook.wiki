@@ -14,8 +14,8 @@ All are open sourced, using Python framework.
 
 | pipeline runner | Passing data between tasks | Parametrization | Docs & community | UI |
 | - | - | - | - | - |
-| Airflow | X | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
-| Orchest |:heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
+| Airflow | X | :heavy_check_mark: (Jinja template)| :heavy_check_mark: | :heavy_check_mark: | 
+| Orchest |:heavy_check_mark: | :heavy_check_mark: (grid search) | :heavy_check_mark: | :heavy_check_mark: | 
 | Prefect|:heavy_check_mark: | :heavy_check_mark: (can be dynamic)|:heavy_check_mark:  |:heavy_check_mark:  | 
 
 Passing data between tasks is the most important criteria. Orchest offers only using Jupyter Notebbok. Therefore for Prefect seems to be good choice. It has derived from Airflow (or by people using it who saw the flows of Airflow). Docs are great, has a slack community, and UI as well for monitoring.
