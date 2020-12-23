@@ -4,5 +4,8 @@ Setting up spatial database locally:
 
 # Internal catalogue of maps.
 
-### Residential density map
+#### Residential density map
 [https://github.com/bkarolina/Residentail-map](https://github.com/bkarolina/Residentail-map)
+
+#### Residential diversity map *(in progress)*
+[https://github.com/bkarolina/Residential_diversity_map](https://github.com/bkarolina/Residential_diversity_map)
