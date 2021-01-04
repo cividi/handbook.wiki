@@ -14,7 +14,7 @@ All are open sourced, using Python framework.
 
 | pipeline runner | Passing data between tasks | Parametrization | Docs & community | UI | Other |
 | - | - | - | - | - | - |
-| Airflow | &#x274C | :heavy_check_mark: (Jinja template)| :heavy_check_mark: | :heavy_check_mark: | Take a time to learn, not intuitive|
+| Airflow | X | :heavy_check_mark: (Jinja template)| :heavy_check_mark: | :heavy_check_mark: | Take a time to learn, not intuitive|
 | Orchest |:heavy_check_mark: | :heavy_check_mark: (grid search) | :heavy_check_mark: | :heavy_check_mark: | intuitive, jupyter notebook only, limited supported connections/staorage..|
 | Prefect|:heavy_check_mark: | :heavy_check_mark: (can be dynamic)|:heavy_check_mark:  |:heavy_check_mark:  | intuitive |
 
