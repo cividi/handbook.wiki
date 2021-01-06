@@ -4,8 +4,8 @@ To do so we use the following tools and approaches for producing meaningful maps
 
 ### Local/Development Stage
 
-- Input: SQL-Query on a local [SpatiaLite Database File](https://www.gaia-gis.it/fossil/libspatialite/index), e.g. for [BfS Datasets](https://github.com/cividi/handbook/wiki/Automation-of-BFS-based-maps)
-- ETL:
+- Large Datasets: SQL-Query on a local [SpatiaLite Database File](https://www.gaia-gis.it/fossil/libspatialite/index), e.g. for [BfS Datasets](https://github.com/cividi/handbook/wiki/Automation-of-BFS-based-maps)
+- ETL Library:
   - Tool: [DataFlows](https://github.com/datahq/dataflows) Python Library by Datopian
   - Tutorial: [https://github.com/datahq/dataflows/blob/master/TUTORIAL.md](https://github.com/datahq/dataflows/blob/master/TUTORIAL.md)
   - Builtin Processors: [https://github.com/datahq/dataflows/blob/master/PROCESSORS.md](https://github.com/datahq/dataflows/blob/master/PROCESSORS.md)
