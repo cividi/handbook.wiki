@@ -9,7 +9,7 @@ To do so we use the following tools and approaches for producing meaningful maps
   - Tool: [DataFlows](https://github.com/datahq/dataflows) Python Library by Datopian
   - Tutorial: [https://github.com/datahq/dataflows/blob/master/TUTORIAL.md](https://github.com/datahq/dataflows/blob/master/TUTORIAL.md)
   - Builtin Processors: [https://github.com/datahq/dataflows/blob/master/PROCESSORS.md](https://github.com/datahq/dataflows/blob/master/PROCESSORS.md)
-  - Library of [Cividi developed Flows](https://github.com/cividi/setzkasten)
+  - Library, the `setzkasten` of [cividi processors](https://github.com/cividi/setzkasten)
 - Local ETL Runner + declarative flows with YAML input:
   - Tool: [Datapackage Pipelines](https://github.com/frictionlessdata/datapackage-pipelines)
   - Documentation/Tutorial: [https://github.com/frictionlessdata/datapackage-pipelines](https://github.com/datahq/dataflows/blob/master/TUTORIAL.md)
