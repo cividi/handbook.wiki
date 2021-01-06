@@ -1,11 +1,13 @@
 Tools and Architecture, see [Tools Overview](Tools-Overview)
 
+## Spatial Database
+
 Setting up spatial database locally: [bkarolina/spatial_database_demo](https://github.com/bkarolina/spatial_database_demo)
 
 Some ideas to implement/improve:
 * exporter --> https://github.com/rgieseke/pandas-datapackage-reader.
 
-# Internal catalogue of maps.
+## Internal catalogue of maps.
 
 - Residential density map: [bkarolina/Residentail-map](https://github.com/bkarolina/Residentail-map)
 
