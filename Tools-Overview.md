@@ -24,7 +24,7 @@ To do so we use the following tools and approaches for producing meaningful maps
     - Polygons and LineStrings: GeoJSON with [Simple Styles](https://github.com/mapbox/simplestyle-spec/tree/master/1.1.0)
     - Circles: [Leaflet Circles](https://leafletjs.com/reference-1.7.1.html#circle)
   - Legend entries (`datapackage.views.spec.legend`): SVG based
-- Export: [Snapshot](Snapshot)s compatible with Gemeindescan
+- Export: [Snapshots](Snapshots) compatible with Gemeindescan
   - [Snapshot Exporter](Snapshot-Exporter)
 
 ### Production
