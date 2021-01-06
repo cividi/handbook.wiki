@@ -18,8 +18,5 @@ Welcome to the handbook wiki!
 
 [See corresponding discussion thread](https://github.com/cividi/handbook/discussions/3) for rating and commenting
 
-- [Automation of BFS based maps](../wiki/Automation-of-BFS-based-maps)
-- [Map Engines Performance Test](../wiki/Map-Engines-Performance-Test)
-- [Pipeline Runner](../wiki/Pipeline-Runner)
 - [Tools Overview](../wiki/Tools-Overview)
 - [Snapshots](../wiki/Snapshots)
