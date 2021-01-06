@@ -12,8 +12,7 @@ Welcome to the handbook wiki!
 
 # Review Status
 
-* Current Review deadline: Jan 8, 2021
-* Last Update: Jan 6, 2021 14:18
+* Current Cycle: Jan 4 - 8, 2021
 
 ## Under Review
 
