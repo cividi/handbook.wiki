@@ -13,10 +13,11 @@ Welcome to the handbook wiki!
 # Review Status
 
 * Current Cycle: Jan 4 - 8, 2021
+* [Discussion thread](https://github.com/cividi/handbook/discussions/3) for rating and commenting
+
+## Picked for Next Documentation Sprint
 
 ## Under Review
-
-[See corresponding discussion thread](https://github.com/cividi/handbook/discussions/3) for rating and commenting
 
 - [Tools Overview](../wiki/Tools-Overview)
 - [Snapshots](../wiki/Snapshots)
