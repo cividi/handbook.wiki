@@ -2,13 +2,18 @@ A collection of links and notes around styling.
 
 ## Maps
 
-1. Maps give complex information `context` - implicitly by linking them to a place/geography or explicitly by showing the spatial relationship between them
+Maps give complex information `context` - implicitly by linking them to a place/geography or explicitly by showing the spatial relationship between them. For readability all other information, e.g. background layers or additional context/annotations etc., should fade into the background and have a b/w or greyscale color scheme. `Data layers` should have a distinct color scheme to convey their information. The same type of `data layers` should be represented in a comparable way across different maps.
 
-1. For readability all other information, e.g. background layers or additional context/annotations etc., should fade into the background and have a b/w or greyscale color scheme
+At it's core a ```cividi``` map should be
 
-1. `data layers` should have a distinct color scheme to convey their information
-
-1. The same type of `data layers` should be represented in a comparable way across different maps
+* **easy** to read and understand
+* be open (cf. [open definition](https://opendefinition.org/od/2.1/en/))
+* have [**accessible colors**](https://www.w3.org/TR/WCAG/#visual-audio-contrast)
+* tell a story
+* be **responsive**
+* show the relevant **context**
+* expose only the relevant user interaction
+* a self contained, reproduceable package (cf. [map data package](maps/map-setup.md#mdp))
 
 ### Further reading
 
