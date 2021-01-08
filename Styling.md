@@ -13,7 +13,7 @@ At it's core a ```cividi``` map should be
 * be **responsive**
 * show the relevant **context**
 * expose only the relevant user interaction
-* a self contained, reproduceable package (cf. [map data package](maps/map-setup.md#mdp))
+* a self contained, reproduceable package (cf. [Snapshots](Snapshots))
 
 ### Further reading
 
