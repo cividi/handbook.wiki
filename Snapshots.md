@@ -10,6 +10,7 @@ A Snapshot
   - For rendering a map: 
     - at least one (geo)spatial `resource` with styling information
     - referenced by a `view` object with a `view.specType` of `gemeindescanSnapshot`
+    - `view.resources` should list the to be rendered resources by `resource.name` in order of display (first -> bottom, last -> top)
   - the `view.spec` should contain
     - `view.spec.bounds`: array of two geopoints (upper left and lower right corners of a rectangle) for rendering an initial viewpoint
     - `view.spec.legend`: array defining the legend entries for the map
