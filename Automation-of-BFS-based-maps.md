@@ -13,9 +13,9 @@ Some ideas to implement/improve:
 
 - Residential diversity map : [bkarolina/Residential_diversity_map](https://github.com/bkarolina/Residential_diversity_map)
 
-  Zurich:
-  https://sandbox.gemeindescan.ch/de/LN4SFC/
-  St.Gallen:
-  https://sandbox.gemeindescan.ch/de/688OEY/
-  Nesslau:
-  https://sandbox.gemeindescan.ch/de/L99GZX/
+  Zurich:  
+  https://sandbox.gemeindescan.ch/de/LN4SFC/  
+  St.Gallen:  
+  https://sandbox.gemeindescan.ch/de/688OEY/  
+  Nesslau:  
+  https://sandbox.gemeindescan.ch/de/L99GZX/  
