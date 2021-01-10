@@ -16,10 +16,10 @@ Some ideas to implement/improve:
   Zurich:
 https://sandbox.gemeindescan.ch/de/LN4SFC/
 
-St.Gallen:
+  St.Gallen:
 
 https://sandbox.gemeindescan.ch/de/688OEY/
 
-Nesslau:
+  Nesslau:
 
 https://sandbox.gemeindescan.ch/de/L99GZX/
