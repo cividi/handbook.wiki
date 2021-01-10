@@ -11,6 +11,13 @@ Some ideas to implement/improve:
 
 - Residential density map: [bkarolina/Residentail-map](https://github.com/bkarolina/Residentail-map)
 
+  Zurich:  
+  https://sandbox.gemeindescan.ch/de/70Y8ON/
+  St.Gallen:  
+  https://sandbox.gemeindescan.ch/de/Q0F8BB/  
+  Nesslau:  
+  https://sandbox.gemeindescan.ch/de/J92PPY/
+
 - Residential diversity map : [bkarolina/Residential_diversity_map](https://github.com/bkarolina/Residential_diversity_map)
 
   Zurich:  
