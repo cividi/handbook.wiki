@@ -26,6 +26,6 @@ Some ideas to implement/improve:
   https://sandbox.gemeindescan.ch/de/688OEY/  
   Nesslau:  
   https://sandbox.gemeindescan.ch/de/L99GZX/
-- Work Density Map:
-- Work Diversity Map:
+- Work Density Map: _in progress_
+- Work Diversity Map: _TO DO_
 - Change in Work & Residential Density Map: [bkarolina/Work_Residential_Density_Map](https://github.com/bkarolina/Work_Residential_Density_Map)
