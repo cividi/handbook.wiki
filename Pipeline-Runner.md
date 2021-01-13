@@ -1,9 +1,5 @@
 ## Epic: As a data engineer I want to run repeatable analysis pipelines on a suitable runner.
 
-Proposal for schema/concept of pipelines and how to use pipeline runner for it:
-[concept_proposal](https://photos.app.goo.gl/fSZf6LUtJuzZz5qz5)
-
-
 Suggestions for pipeline runner:  
 * Airflow 
 * orchest
@@ -19,6 +15,23 @@ All are open sourced, using Python framework.
 | Prefect|:heavy_check_mark: | :heavy_check_mark: (can be dynamic)|:heavy_check_mark:  |:heavy_check_mark:  | :heavy_check_mark: | intuitive |
 
 Passing data between tasks is the most important criteria. Orchest offers only using Jupyter Notebbok. Therefore for Prefect seems to be good choice. It has derived from Airflow (or by people using it who saw the flows of Airflow). Docs are great, has a slack community, and UI as well for monitoring.
+
+Proposal for schema/concept/skeleton of pipelines and how to use pipeline runner for it:
+[concept_proposal](https://photos.app.goo.gl/fSZf6LUtJuzZz5qz5)
+
+## Workflow pipeline runner skeleton
+
+Request comes, with information about type of map. Every map has a "definition" in library. Definition contains files such as:
+* sql script, 
+* template.txt, 
+* default_dic.txt, 
+* etc.
+
+Then the tasks in workflow pipeline runner should be:
+* fetch the definition of request/map
+* fetch data (sql query)
+* datapackage pipeline (break in smaller subtasks: create spec, run, exporter)
+* upload snapshot
 
 ## Notes from reasearch
 ### Airflow
