@@ -10,7 +10,6 @@ Some ideas to implement/improve:
 ## Internal catalogue of maps.
 
 - Residential density map: [bkarolina/Residentail-map](https://github.com/bkarolina/Residentail-map)
-
   - Zurich:  
     https://sandbox.gemeindescan.ch/de/70Y8ON/  
   - St.Gallen:  
@@ -19,28 +18,27 @@ Some ideas to implement/improve:
     https://sandbox.gemeindescan.ch/de/J92PPY/
 
 - Residential diversity map : [bkarolina/Residential_diversity_map](https://github.com/bkarolina/Residential_diversity_map)
-
-  Zurich:  
-  https://sandbox.gemeindescan.ch/de/LN4SFC/  
-  St.Gallen:  
-  https://sandbox.gemeindescan.ch/de/688OEY/  
-  Nesslau:  
-  https://sandbox.gemeindescan.ch/de/L99GZX/
+  - Zurich:  
+    https://sandbox.gemeindescan.ch/de/LN4SFC/  
+  - St.Gallen:  
+    https://sandbox.gemeindescan.ch/de/688OEY/  
+  - Nesslau:  
+    https://sandbox.gemeindescan.ch/de/L99GZX/
 
 - Work Density Map: [Brieden/Work_diversity_map](https://github.com/Brieden/Work_diversity_map)
+  - Zurich:  
+    https://sandbox.gemeindescan.ch/de/GQRRJA/  
+  - St.Gallen:  
+    https://sandbox.gemeindescan.ch/de/1WC78C/  
+  - Nesslau:  
+    https://sandbox.gemeindescan.ch/de/X7CDN0/
 
-  Zurich:  
-  https://sandbox.gemeindescan.ch/de/GQRRJA/  
-  St.Gallen:  
-  https://sandbox.gemeindescan.ch/de/1WC78C/  
-  Nesslau:  
-  https://sandbox.gemeindescan.ch/de/X7CDN0/
 - Work Diversity Map: _TO DO_
-- Change in Work & Residential Density Map: [bkarolina/Work_Residential_Density_Map](https://github.com/bkarolina/Work_Residential_Density_Map)
 
-  Zurich:  
-  https://sandbox.gemeindescan.ch/de/VFUTMS/  
-  St.Gallen:  
-  https://sandbox.gemeindescan.ch/de/WJ7GV1/  
-  Nesslau:  
-  https://sandbox.gemeindescan.ch/de/YXSUON/
+- Change in Work & Residential Density Map: [bkarolina/Work_Residential_Density_Map](https://github.com/bkarolina/Work_Residential_Density_Map)
+  - Zurich:  
+    https://sandbox.gemeindescan.ch/de/VFUTMS/  
+  - St.Gallen:  
+    https://sandbox.gemeindescan.ch/de/WJ7GV1/  
+  - Nesslau:  
+    https://sandbox.gemeindescan.ch/de/YXSUON/
