@@ -29,3 +29,7 @@ Some ideas to implement/improve:
 - Work Density Map: _in progress_
 - Work Diversity Map: _TO DO_
 - Change in Work & Residential Density Map: [bkarolina/Work_Residential_Density_Map](https://github.com/bkarolina/Work_Residential_Density_Map)
+  Zurich:  
+  St.Gallen:  
+  Nesslau:  
+  https://sandbox.gemeindescan.ch/de/YXSUON/
