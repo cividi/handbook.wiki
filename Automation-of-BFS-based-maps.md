@@ -25,7 +25,7 @@ Some ideas to implement/improve:
   - Nesslau:  
     https://sandbox.gemeindescan.ch/de/L99GZX/
 
-- Work Density Map: [Brieden/Work_diversity_map](https://github.com/Brieden/Work_diversity_map)
+- Work Diversity Map: [Brieden/Work_diversity_map](https://github.com/Brieden/Work_diversity_map)
   - Zurich:  
     https://sandbox.gemeindescan.ch/de/GQRRJA/  
   - St.Gallen:  
@@ -33,7 +33,7 @@ Some ideas to implement/improve:
   - Nesslau:  
     https://sandbox.gemeindescan.ch/de/X7CDN0/
 
-- Work Diversity Map: _TO DO_
+- Work Density Map: _TO DO_
 
 - Change in Work & Residential Density Map: [bkarolina/Work_Residential_Density_Map](https://github.com/bkarolina/Work_Residential_Density_Map)
   - Zurich:  
