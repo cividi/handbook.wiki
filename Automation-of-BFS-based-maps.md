@@ -26,7 +26,8 @@ Some ideas to implement/improve:
   https://sandbox.gemeindescan.ch/de/688OEY/  
   Nesslau:  
   https://sandbox.gemeindescan.ch/de/L99GZX/
-- Work Density Map: 
+
+- Work Density Map: [Brieden/Work_diversity_map](https://github.com/Brieden/Work_diversity_map)
 
   Zurich:  
   https://sandbox.gemeindescan.ch/de/GQRRJA/  
