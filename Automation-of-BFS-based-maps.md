@@ -31,7 +31,7 @@ Some ideas to implement/improve:
 - Change in Work & Residential Density Map: [bkarolina/Work_Residential_Density_Map](https://github.com/bkarolina/Work_Residential_Density_Map)
 
   Zurich:  
-  https://sandbox.gemeindescan.ch/de/VFUTMS/
+  https://sandbox.gemeindescan.ch/de/VFUTMS/  
   St.Gallen:  
   https://sandbox.gemeindescan.ch/de/WJ7GV1/  
   Nesslau:  
