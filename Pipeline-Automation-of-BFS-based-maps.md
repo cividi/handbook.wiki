@@ -49,3 +49,6 @@ Some ideas to implement/improve:
     https://sandbox.gemeindescan.ch/de/WJ7GV1/  
   - Nesslau:  
     https://sandbox.gemeindescan.ch/de/YXSUON/
+
+## Simple Prefect Setup & Skeleton
+Prefect Cloud UI + our machine (in the future hosted at Ungleichen?), where agent would be running. 
