@@ -1,5 +1,7 @@
 ## Epic: As a data engineer I want to run repeatable analysis pipelines on a suitable runner.
 
+UPDATE: Working with Prefect, any details you can find here: (Pipeline-Automation-of-BFS-based-maps)[https://github.com/cividi/handbook/wiki/Pipeline-Automation-of-BFS-based-maps]
+
 Suggestions for pipeline runner:  
 * Airflow 
 * orchest
