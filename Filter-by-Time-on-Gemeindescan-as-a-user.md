@@ -19,3 +19,7 @@ The second one shows a time series with a smaller number of points in time. This
 
 ### User Experience:
 This additional function allows users to explore the data in a further dimension dynamically. The points in time should be viewed as independent. It is also essential that a snapshot still represents a finished document and that the user does not have to adjust many controls first to get its insides.
+
+### First draft:
+Work density of the BFS data generated with the new dataflow-pipeline. With only eight years / eight categories, the data is not particularly continuous. A presentation with categories instead of a slider would be more clear.
+[https://brieden.github.io/Leaflet-timeline-Example-of-temporal-GeoData/ZH_Work_Density_Chronology.html](https://brieden.github.io/Leaflet-timeline-Example-of-temporal-GeoData/ZH_Work_Density_Chronology.html)
