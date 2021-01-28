@@ -52,3 +52,5 @@ Some ideas to implement/improve:
 
 ## Simple Prefect Setup & Skeleton
 Prefect Cloud UI + our machine (in the future hosted at Ungleichen?), where agent would be running. 
+
+https://github.com/cividi/gemeinde_workflows
