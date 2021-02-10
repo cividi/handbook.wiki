@@ -6,7 +6,7 @@ When you click on "RUN" in options (not QUICK RUN!) You can see "Parameters" in 
 
 ![](https://github.com/cividi/handbook/blob/main/images/docs.png)
 ### How to get a snapshot?
-After you ran workflow with desired parameters, you can find your snapshot_<uid> here: 
+After you ran workflow with desired parameters, you can find your snapshot_\<uid\> here:  
 http://192.168.20.143:8080/ and upload to gemeindescan.
 
 ![](https://github.com/cividi/handbook/blob/main/images/dir.png)
