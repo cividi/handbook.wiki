@@ -8,6 +8,8 @@ After you ran workflow with desired parameters, you can find your snapshot_<uid>
 
 Voilà! You have created another map just by a click! 🤘🏻 
 
+### Available Parameters
+
 Residential Density:
 `year` : int, <2012, 2019>  
 `center` : list, X Y (LV95)  
