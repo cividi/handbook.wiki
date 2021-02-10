@@ -10,12 +10,12 @@ Voilà! You have created another map just by a click! 🤘🏻
 
 ### Available Parameters
 
-Residential Density:
+Residential Density:  
 `year` : int, <2012, 2019>  
 `center` : list, X Y (LV95)  
 `radius`: int, (meters)
 
-Residential Diversity: 
+Residential Diversity:  
 `year` : int, <2012, 2019>  
 `center` : list, X Y (LV95)  
 `radius`: int, (meters)
@@ -25,12 +25,12 @@ Work Density:
 `center` : list, X Y (LV95)  
 `radius`: int, (meters)
 
-Work Diversity:
+Work Diversity:  
 `year` : int, <2011, 2018>  
 `center` : list, X Y (LV95)  
 `radius`: int, (meters)
 
-Change Work & Residential Density:
+Change Work & Residential Density:  
 `year1` : int, <2012, 2018>  
 `year2` : int, <2012, 2018>  
 `center` : list, X Y (LV95)  
