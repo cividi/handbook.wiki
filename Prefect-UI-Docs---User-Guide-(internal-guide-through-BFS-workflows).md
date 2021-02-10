@@ -7,3 +7,32 @@ When you click on "RUN" in options (not QUICK RUN!) You can see "Parameters" in 
 After you ran workflow with desired parameters, you can find your snapshot_<uid> here: http://192.168.20.143:8080/ adn upload to gemeindescan.
 
 Voilà! You have created another map just by a click! 🤘🏻 
+
+Residential Density:
+`year` : int, <2012, 2019>  
+`center` : list, X Y (LV95)  
+`radius`: int, (meters)
+
+Residential Diversity: 
+`year` : int, <2012, 2019>  
+`center` : list, X Y (LV95)  
+`radius`: int, (meters)
+
+Work Density:
+`year` : int, <2011, 2018>  
+`center` : list, X Y (LV95)  
+`radius`: int, (meters)
+
+Work Diversity:
+`year` : int, <2011, 2018>  
+`center` : list, X Y (LV95)  
+`radius`: int, (meters)
+
+Change Work & Residential Density:
+`year1` : int, <2012, 2018>  
+`year2` : int, <2012, 2018>  
+`center` : list, X Y (LV95)  
+`radius`: int, (meters)
+
+
+
