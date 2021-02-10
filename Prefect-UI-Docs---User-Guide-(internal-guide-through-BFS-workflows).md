@@ -20,7 +20,7 @@ Residential Diversity:
 `center` : list, X Y (LV95)  
 `radius`: int, (meters)
 
-Work Density:
+Work Density:  
 `year` : int, <2011, 2018>  
 `center` : list, X Y (LV95)  
 `radius`: int, (meters)
