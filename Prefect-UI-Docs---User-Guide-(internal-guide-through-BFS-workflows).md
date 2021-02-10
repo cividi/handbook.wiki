@@ -8,7 +8,7 @@ When you click on "RUN" in options (not QUICK RUN!) You can see "Parameters" in 
 ### How to get a snapshot?
 After you ran workflow with desired parameters, you can find your snapshot_<uid> here: http://192.168.20.143:8080/ adn upload to gemeindescan.
 
-![](![Prefect UI](https://github.com/cividi/handbook/images/dir.png))
+![](https://github.com/cividi/handbook/blob/main/images/dir.png)
 
 Voilà! You have created another map just by a click! 🤘🏻 
 
