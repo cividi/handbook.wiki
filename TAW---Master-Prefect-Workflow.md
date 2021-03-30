@@ -16,5 +16,5 @@ Therefore, proposed architecture looks like this (now under development):
 
 ## TAW Tasks
 1. Loading part
-- GetConfig(name_map)--> take name of the map, load `config.yaml`
-- CreateRequestDir(working_dir) --> create project directory, where all files created during `taw` would be stored 
+- `GetConfig(name_map)`--> take name of the map, load `config.yaml`
+- `CreateRequestDir(working_dir)` --> create project directory, where all files created during `taw` would be stored 
