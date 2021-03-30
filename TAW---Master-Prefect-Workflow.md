@@ -15,6 +15,11 @@ Therefore, proposed architecture looks like this (now under development):
 - _(list other dependencies here)_
 
 ## TAW Tasks
-1. Loading part
-- `GetConfig(name_map)`--> take name of the map, load `config.yaml`
-- `CreateRequestDir(working_dir)` --> create project directory, where all files created during `taw` would be stored 
+### 1. Loading part
+- `GetConfig()`--> take name of the map, load `config.yaml`
+- `CreateRequestDir()` --> create project directory, where all files created during `taw` would be stored 
+
+### 2. Extract part
+- `Fetch()` --> from where I should get data? (database, url, ....) and get data accordingly
+            --> validation steps here (?)
+- `Extract` --> data to sqlite --> sqlite to datasette --> query through defined url from datasette, publish
