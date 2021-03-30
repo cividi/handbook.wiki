@@ -4,7 +4,7 @@ The aim is to have maintainable workflow, with flexibility to the future with ad
 Therefore, proposed architecture looks like this (now under development):   
 
 1. `taw.py` - high level master workflow, easy to understand what steps/tasks need to be execute. Similar to this: [https://gist.github.com  /LordBastor/097f39a500be9346413d064f12fa675d#file-flow-py](https://gist.github.com/LordBastor/097f39a500be9346413d064f12fa675d#file-flow-py)
-2. `util` - local library. In this folder it can be found definition of tasks (class of Prefect Task). Similar to this: [https://gist.github.com/LordBastor/9dd64cef3cc69c3f987d0f341e39af2e#file-tasks-py](https://gist.github.com/LordBastor  /9dd64cef3cc69c3f987d0f341e39af2e#file-tasks-py)  
+2. `util` - local library. In this folder it can be found definition of tasks (class of Prefect Task). Similar to this: [https://gist.github.com/LordBastor/9dd64cef3cc69c3f987d0f341e39af2e#file-tasks-py](https://gist.github.com/LordBastor  /9dd64cef3cc69c3f987d0f341e39af2e#file-tasks-py)
 3. `config_map` - yaml file, that contains all necessary to parameters of the map (from old approach: default_dic, dataflows flows, etc).  
 4. find place where self-defined functions live  
 
