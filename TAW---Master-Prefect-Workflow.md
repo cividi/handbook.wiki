@@ -13,3 +13,8 @@ Therefore, proposed architecture looks like this (now under development):
 - [datasette](https://datasette.io/) 
 - [Prefect](https://www.prefect.io/)
 - _(list other dependencies here)_
+
+## TAW Tasks
+1. Loading part
+- GetConfig(name_map)--> take name of the map, load `config.yaml`
+- CreateRequestDir(working_dir) --> create project directory, where all files created during `taw` would be stored 
