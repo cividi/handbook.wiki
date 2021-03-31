@@ -22,12 +22,10 @@ See Opendata.ch [Forum](https://forum.opendata.ch/c/expeditions/hackathons/16/l/
 
 ## Running an event
 
-There are excellent handbooks out there that cover this in detail. We may put in some effort to more up-to-date documentation, for now here are some links:
+There are excellent handbooks out there that cover this in detail. You can find the links at https://github.com/hackathons-ftw/awesome-hackathon
+
+To read about events which are specific to geodata, see:
 
 - https://geohackweek.github.io/preliminary/00-geohack-intro/
-- https://www.mediawiki.org/wiki/Hackathons/Handbook
-- http://handbook.opendatalab.eu/
-- https://guide.mlh.io/
-- https://handbook.mattermost.com/contributors/contributors/how-to-run-a-hackathon
-- https://forum.opendata.ch/t/a-guide-to-remote-hackdays
-- https://github.com/hackathons-ftw/awesome-hackathon
+- https://www.dresden.de/de/wirtschaft/wirtschaftsstandort/projekte-kooperationen/open-data-camp-2019.php
+- https://cividi.ch/geohackmin
