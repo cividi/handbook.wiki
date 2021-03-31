@@ -8,7 +8,7 @@ Here is a popular introduction by Oleg which, in his humble opinion, and in spit
 
 ## What roles are involved?
 
-The traditional [make.opendata.ch hackathons](http://make.opendata.ch/wiki/information:badge) had only three roles: Ideator, Developer, Designer. At [geohackmin](https://cividi.ch/geohackmin), the first cividi-organized hackathon, we defined the following roles:
+Every hackathon tries in its own way to mix and match participant profiles. The traditional [make.opendata.ch hackathons](http://make.opendata.ch/wiki/information:badge) had only three roles: Ideator, Developer, Designer. At [geohackmin](https://cividi.ch/geohackmin), the first cividi-organized hackathon, we defined the following roles:
 
 - 🖍️ Designer (30%)
 - ⚙️ Coder (30%)
@@ -16,13 +16,18 @@ The traditional [make.opendata.ch hackathons](http://make.opendata.ch/wiki/infor
 - 💡 Challenger (5%)
 - 🛡️ Operator (5%)
 
-## Preparation
+## Where to join an event?
+
+See Opendata.ch [Forum](https://forum.opendata.ch/c/expeditions/hackathons/16/l/latest) and [Calendar](https://forum.opendata.ch/t/upcoming-events/40) | [Hackalist](http://www.hackalist.org/) | [Devpost](https://devpost.com) | [Hackathon.io](http://hackathon.io/) | [Near me](http://hackathonsnear.me/) | [MIT](https://news.mit.edu/topic/hackathon) | [ChallengeRocket](https://challengerocket.com/hackathons-and-challenges.html) | [SparkBoard](https://opengeneva.sparkboard.com/)
+
+## Running an event
 
 There are excellent handbooks out there that cover this in detail. We may put in some effort to more up-to-date documentation, for now here are some links:
 
 - https://geohackweek.github.io/preliminary/00-geohack-intro/
 - https://www.mediawiki.org/wiki/Hackathons/Handbook
-- https://handbook.mattermost.com/contributors/contributors/how-to-run-a-hackathon
-- https://forum.opendata.ch/t/a-guide-to-remote-hackdays
 - http://handbook.opendatalab.eu/
 - https://guide.mlh.io/
+- https://handbook.mattermost.com/contributors/contributors/how-to-run-a-hackathon
+- https://forum.opendata.ch/t/a-guide-to-remote-hackdays
+- https://github.com/hackathons-ftw/awesome-hackathon
