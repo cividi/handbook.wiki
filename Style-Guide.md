@@ -15,7 +15,11 @@ At it's core a ```cividi``` map should be
 * expose only the relevant user interaction
 * a self contained, reproduceable package (cf. [Snapshots](Snapshots))
 
-### Further reading
+# Inspirations
+
+Some links to similar / inspiring style and brand guides guides.
+
+### Design guidelines involving maps
 
 - https://data.london.gov.uk/blog/city-intelligence-data-design-guidelines/
 - https://urbaninstitute.github.io/graphics-styleguide/#maps
@@ -23,3 +27,9 @@ At it's core a ```cividi``` map should be
 - https://www.e-education.psu.edu/geog486/node/642
 - https://carto.com/help/tutorials/introduction-to-map-design-part-2/
 - https://github.com/CartoDB/labs-colorscales
+- https://github.com/OrdnanceSurvey/GeoDataViz-Toolkit
+- http://gismanual.com/style/
+
+### Branding and general style guides
+
+- https://issuu.com/fellipecruz/docs/brand_guidelines_mp
