@@ -25,3 +25,6 @@ Therefore, proposed architecture looks like this (now under development):
 - `Fetch()` --> from where I should get data? (database, url, ....) and get data accordingly
             --> validation steps here (?)
 - `Extract` --> data to sqlite --> sqlite to datasette --> query through defined url from datasette, publish
+
+#### Contribution:  
+How one can contribute to the project, aka add their map/analysis?
