@@ -1,2 +1,4 @@
-# Handbook candidates
+# Candidates
 - [Data Validation](Data-Validation)
+- [Style-Guide](Style-Guide)
+- [Snapshots](Snapshots)
