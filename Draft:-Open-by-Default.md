@@ -11,6 +11,10 @@ We believe planning processes need to be open in their goals, processes, assumpt
 cividi operates on the "open by default" principle. If projects, software developments etc. do not contain sensitive (e.g. private) data or are only a one-off test our work is openly available, e.g. on GitHub.
 In addition we develop and run the [dfour platform](https://github.com/cividi/spatial-data-package-platform) based on the [Frictionless data standard](https://frictionlessdata.io) enabling open publication and access e.g. to planning related documents.
 
+For our current projects we see them positioned as shown below.
+
+![](https://cividi-zurich.eu-central-1.linodeobjects.com/02-images/openbydefault.png)
+
 ## How do you make money if things are "freely available"?
 
 The work we do and expertise we bring to the table (aka consulting) results in commissioned work, which allows us to invest heavily in tooling we see is missing or incomplete. The tools however we see as part of a wider open ecosystem, where we both benefit from and contribute back to open source projects. They only generate value if they are part of a community of users and developers. Open means you can avoid buildings things multiple times, but rather combine existing solutions (saving cost) and fill the gaps (making the ecosystem more robust).
