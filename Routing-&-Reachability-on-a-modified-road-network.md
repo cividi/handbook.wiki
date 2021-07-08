@@ -37,3 +37,46 @@ In the case of Wittenbach:
     - If you change the config or the input file after the last GraphHopper run: you have to delete the ``graph-cache`` folder
     - run service: ``java -Ddw.graphhopper.datareader.file=wtb.osm.pbf -jar *.jar server config-example.yml``
     
+
+
+## Valhalla
+If you don't need scenario cases and just need a powerful many-to-many routing: use Valhalla with this upgrade:
+
+Docker Compose file for latest switzerland:
+```
+version: '3.0'
+services:
+  valhalla:
+    image: gisops/valhalla:latest
+    container_name: valhalla_latest
+    ports:
+      - 2005:8002
+    environment:
+      - tile_urls=https://download.geofabrik.de/europe/switzerland-latest.osm.pbf
+      - min_x=5
+      - min_y=45
+      - max_x=11
+      - max_y=48
+      - use_tiles_ignore_pbf=True
+      - force_rebuild=True
+      - force_rebuild_elevation=True
+      - build_elevation=True
+      - build_admins=True
+      - build_time_zones=True
+```
+
+
+
+Default settings for the traveling-matrix(many-to-many) are to limited.
+"n": 50
+
+How to extend it:
+1. ``docker-compose up`` for [new vahalla docker](https://github.com/gis-ops/docker-valhalla)
+2. find corresponding ``container_id_or_name``
+3. change valhalla.json inside the docker:
+ - ``docker exec -it <container_id_or_name> sed -i 's/max_matrix_locations": 50/max_matrix_locations": 5000/g' custom_files/valhalla.json``
+ - or
+     1. ``docker exec -it <container_id_or_name> /bin/bash``
+     2.  ``sed -i 's/max_matrix_locations": 50/max_matrix_locations": 5000/g' custom_files/valhalla.json``
+4. restart docker: ``docker restart <container_id_or_name>``
+
