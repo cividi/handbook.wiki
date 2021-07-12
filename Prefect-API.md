@@ -15,6 +15,12 @@ query getFlowsForProject($project: String!){
 }
 ```
 
+```json
+{
+  "project": "dufour"
+}
+```
+
 Trigger a flow based on flow id, including parameters
 
 ```gql
