@@ -57,7 +57,7 @@ r = client.post(f'%s/account/login/' % # make the POST request
 sessionid = client.cookies['sessionid']
 ```
 
-3. Get a `Snapshot ID` and a `Workspace ID`
+## Step 3: Get a `Snapshot ID` and a `Workspace ID`
 
 To upload a file we need the snapshot ID. This can be either an existing snapshot or creating a new snapshot via `SnapshotMutation` on GraphQL API.
 
@@ -158,7 +158,7 @@ else:
 
 ```
 
-4. Upload snapshot.json to Django REST endpoint
+## Step 4: Upload snapshot.json to Django REST endpoint
 
 This consists of a `PATCH` request to `/api/v1/snapshots/<SNAPSHOT ID>/`, with the `X-CSRFToken` header set to the `CORS-Token` from earlier and two cookies
 - `csrftoken` set to the CORS-token (see CORS-token step)
