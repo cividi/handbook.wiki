@@ -4,6 +4,24 @@ A scratch pad and investigation on common patterns for [Frictionless Pipelines](
 
 A Frictionless Pipelines takes a Frictionless [`Resource`](https://specs.frictionlessdata.io/data-resource/) or [`Data Package`](https://specs.frictionlessdata.io/data-package/) and applies one or many transformation `Steps`. A step can either be one of the built in [library steps](https://framework.frictionlessdata.io/docs/guides/transform-steps) or a custom step function.
 
+In python this looks something like this
+```python
+from frictionless import Package, transform, steps
+
+target = transform(
+    Package("datapackage.json"),
+    steps=[
+        steps.resource_transform(name="main",steps=[
+            steps.table_normalize(),
+            steps.row_sort(field_names=["delta"]),
+    ]
+)
+
+print(target.schema)
+print(target.get_resource("main").read_rows())
+
+```
+
 ## To do
 
 find easier ways, to
