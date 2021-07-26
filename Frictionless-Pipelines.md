@@ -8,3 +8,7 @@ find easier ways, to
 
 in general
 - working with Packages instead of single Resources (-> more like Data Flows / Data Package Pipeline)
+
+## Examples (might be in private repos)
+
+- [MISS Import](https://github.com/cividi/008-GEK-Wittenbach/blob/main/notebooks/06-miss-od-import.ipynb)
