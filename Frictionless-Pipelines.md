@@ -22,6 +22,22 @@ print(target.get_resource("main").read_rows())
 
 ```
 
+The same pipeline can also be expressed declaratively as json/yaml in the following way:
+
+```yaml
+tasks:
+  - type: package
+    source: datapackage.json
+    steps:
+      - code: resource-transform
+        name: main
+        steps:
+           - code: table-normalize
+           - code: row-sort
+             field_names:
+               - delta
+```
+
 ## To do
 
 find easier ways, to
