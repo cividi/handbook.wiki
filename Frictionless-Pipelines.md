@@ -9,9 +9,9 @@ In python this looks something like this
 from frictionless import Package, transform, steps
 
 target = transform(
-    Package("datapackage.json"),
+    Package("datapackage.json"),  # load from a file based descriptor
     steps=[
-        steps.resource_transform(name="main",steps=[
+        steps.resource_transform(name="main",steps=[  # apply steps to `main` resource
             steps.table_normalize(),
             steps.row_sort(field_names=["delta"]),
     ]
