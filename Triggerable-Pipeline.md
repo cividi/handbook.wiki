@@ -97,5 +97,5 @@ tasks:
                 - {{ categ }} {% endfor %}
 ```
 
-One can notice `format: osm`. This is not standard format of frictionless data --> custom plugin (OsmPlugin()).
+One can notice `format: osm`. This is not standard format of frictionless data --> custom plugin (OsmPlugin()). `OsmPlugin()` can be found in `018-Innotour` project repo, or `setzkasten`.
 
