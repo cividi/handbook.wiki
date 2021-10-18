@@ -1,8 +1,8 @@
-Triggerable pipeline is reausable workflow pipeline which run any data analysis. We split data logic and flow management, through frictionless and Prefect (respectively). 
+Triggerable pipeline is reausable workflow pipeline which run any data analysis. We split data logic and flow management, through frictionless and Prefect (respectively).   
 
 ![](https://github.com/cividi/handbook/blob/main/images/Architecture.png)
 
-Aim: as an analyst I want to give parameters to pipeline ({name: recipe_name, parameters: recipe_parameters}) to workflow runner (Prefect workflow) and as output I want to notify where on dføur is my analysis.
+Aim: as an analyst I want to give parameters to pipeline ({name: recipe_name, parameters: recipe_parameters}) to workflow runner (Prefect workflow) and as output I want to notify where on dføur is my analysis.   
 
 ![](https://github.com/cividi/handbook/blob/main/images/trigerable_pipeline.png)
 
@@ -35,7 +35,12 @@ Workflow's Tasks:
 (8. Notify requester
   - sent e-mail to requester with link to the analysis)
 
+To dive into to writing cusotm Plugins and Steps, it is strongly recommended to look into [Frictionless repository](https://github.com/frictionlessdata/frictionless-py).
+
+
 ### Recipe
+This file serves to validate whether input parameters are valid:
+
 `poi.yaml` :
 ```yaml
 schema:
@@ -45,6 +50,8 @@ schema:
     - name: categories
       type: array
 ```
+
+This file serves as validation of requested data and it contains transformations steps (pipeline) with corresponding metadata:
 
 `poi.txt` :
 ```
