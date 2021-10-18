@@ -37,6 +37,18 @@ Workflow's Tasks:
 
 To dive into to writing cusotm Plugins and Steps, it is strongly recommended to look into [Frictionless repository](https://github.com/frictionlessdata/frictionless-py).
 
+How source code is organized (currently, recipes should be store elsewhere):
+```bash
+.
+└── src
+    ├── frictionless_osm.py
+    ├── frictionless_poi_steps.py
+    ├── recipes
+    │   ├── poi.txt
+    │   └── poi.yml
+    ├── tasks.py
+    └── triggerable-pipeline.py
+```
 
 ### Recipe
 This file serves to validate whether input parameters are valid:
